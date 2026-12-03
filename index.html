@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Açaí do Bairro Adamastor — pedidos e arquitetura do sistema.">
+  <title>Açaí do Bairro | Adamastor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> AÇAÍ FRESQUINHO • FEITO NA HORA • ADAMASTOR</div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Açaí do Bairro - início">
+      <span class="brand-mark">A<span>+</span></span>
+      <span><b>Açaí do Bairro</b><small>ADAMASTOR</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#cardapio">Cardápio</a>\n      <a href="#pedido">Montar pedido</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#arquitetura">Arquitetura do sistema</a>
+    </nav>
+    <a class="header-cta" href="#pedido">Pedir agora <span>↗</span></a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span>✦</span> SEU MOMENTO MAIS GOSTOSO</div>
+        <h1>Seu açaí.<br><em>Do seu jeito.</em></h1>
+        <p>Monte sua combinação favorita, escolha como receber e acompanhe o valor do pedido em tempo real.</p>
+        <a class="primary-link" href="#pedido">Montar meu açaí <span>↓</span></a>
+        <div class="hero-trust">
+          <span>● Copo de 300 mL</span><span>● Até 2 adicionais</span><span>● Pedido personalizado</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Açaí cremoso com frutas e acompanhamentos">
+        <div class="hero-photo-frame">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=1100&q=88" alt="Tigela de açaí com frutas frescas e granola">
+          <div class="photo-sticker">100% <b>delícia</b> <span>♥</span></div>
+        </div>
+        <div class="floating-tag">feito na hora <span>♥</span></div>
+      </div>
+    </section>
+
+    <section class="benefit-strip" id="como-funciona">
+      <div><span class="benefit-icon">🍇</span><span><b>Seu açaí personalizado</b><small>Escolha até 2 adicionais</small></span></div>
+      <div><span class="benefit-icon">🛵</span><span><b>Você escolhe como recebe</b><small>Balcão ou entrega</small></span></div>
+      <div><span class="benefit-icon">🔒</span><span><b>Privacidade respeitada</b><small>Aceite antes de finalizar</small></span></div>
+    </section>
+
+
+
+    <section class="fresh-note">
+      <div class="fresh-note-inner"><span class="fresh-icon">✦</span><div><b>Seu pedido, do começo ao fim</b><p>Escolha os acompanhamentos, confira o total e selecione como quer receber.</p></div><a href="#pedido">Quero montar o meu <span>↗</span></a></div>
+    </section>
+
+    <section class="flavors-section section-wrap" id="cardapio">
+      <div class="section-heading gallery-heading">
+        <div><div class="eyebrow">ESCOLHA SEU MOMENTO</div><h2>Feito para dar água na boca</h2><p>Inspire-se nas combinações e monte o seu pedido do seu jeito.</p></div>
+        <span class="gallery-pill">🍓 Ingredientes selecionados</span>
+      </div>
+      <div class="flavor-grid">
+        <article class="flavor-card flavor-large">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=1000&q=88" alt="Açaí na tigela com frutas frescas">
+          <div class="flavor-overlay"><span>O clássico</span><h3>Açaí com frutas</h3><p>Cremoso, refrescante e cheio de sabor.</p></div>
+        </article>
+        <article class="flavor-card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=800&q=85" alt="Tigela de açaí com acompanhamentos">
+          <div class="flavor-overlay"><span>Energia boa</span><h3>Seu bowl favorito</h3><p>Uma pausa que vale a pena.</p></div>
+        </article>
+        <article class="flavor-card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=800&q=85" alt="Frutas frescas para acompanhar o açaí">
+          <div class="flavor-overlay"><span>Do seu jeito</span><h3>Mais cor, mais sabor</h3><p>Combine seus adicionais preferidos.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order-section section-wrap" id="pedido">
+      <div class="section-heading">
+        <div><div class="eyebrow">VAMOS COMEÇAR?</div><h2>Monte seu pedido</h2></div>
+        <div class="step-note"><span>01</span> PERSONALIZE <i>→</i> <span>02</span> RECEBA</div>
+      </div>
+
+      <div class="order-layout">
+        <div class="builder">
+          <article class="panel product-panel">
+            <div class="panel-heading"><span class="number">01</span><div><h3>Escolha seu açaí</h3><p>Uma opção clássica para começar.</p></div></div>
+            <div class="product-card">
+              <div class="product-visual"><img loading="lazy" src="https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=500&q=85" alt="Açaí servido com frutas"><i>300 mL</i></div>
+              <div class="product-info"><span class="tag">MAIS PEDIDO</span><h4>Açaí tradicional</h4><p>Cremoso, geladinho e perfeito para personalizar.</p><b>R$ 15,00</b></div>
+              <span class="selected-check">✓</span>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><span class="number">02</span><div><h3>Adicione seu toque</h3><p>Escolha até <b>2 adicionais</b>. O terceiro será bloqueado.</p></div></div>
+            <div class="extras-grid">
+              <label class="extra-option"><input class="adicional" type="checkbox" value="3" data-name="Leite em pó"><span class="extra-emoji">🥛</span><span class="extra-name">Leite em pó</span><b>+ R$ 3</b><span class="checkmark">✓</span></label>
+              <label class="extra-option"><input class="adicional" type="checkbox" value="3" data-name="Granola"><span class="extra-emoji">🌾</span><span class="extra-name">Granola</span><b>+ R$ 3</b><span class="checkmark">✓</span></label>
+              <label class="extra-option"><input class="adicional" type="checkbox" value="4" data-name="Creme de avelã"><span class="extra-emoji">🍫</span><span class="extra-name">Creme de avelã</span><b>+ R$ 4</b><span class="checkmark">✓</span></label>
+              <label class="extra-option"><input class="adicional" type="checkbox" value="2" data-name="Banana"><span class="extra-emoji">🍌</span><span class="extra-name">Banana</span><b>+ R$ 2</b><span class="checkmark">✓</span></label>
+              <label class="extra-option"><input class="adicional" type="checkbox" value="3" data-name="Morango"><span class="extra-emoji">🍓</span><span class="extra-name">Morango</span><b>+ R$ 3</b><span class="checkmark">✓</span></label>
+            </div>
+            <div class="limit-row"><span id="contador">0 de 2 selecionados</span><span id="mensagem" role="status" aria-live="polite">Você pode escolher mais 2.</span></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading"><span class="number">03</span><div><h3>Como você quer receber?</h3><p>Selecione uma opção de retirada ou entrega.</p></div></div>
+            <div class="delivery-options">
+              <label class="delivery-option"><input type="radio" name="entrega" value="0" data-name="Balcão"><span class="delivery-icon">🏪</span><span><b>Retirar no balcão</b><small>Sem taxa de entrega</small></span><strong>Grátis</strong></label>
+              <label class="delivery-option"><input type="radio" name="entrega" value="5" data-name="Motoboy próprio"><span class="delivery-icon">🛵</span><span><b>Motoboy próprio</b><small>Entrega da equipe Adamastor</small></span><strong>R$ 5,00</strong></label>
+              <label class="delivery-option"><input type="radio" name="entrega" value="7" data-name="Parceiro terceirizado"><span class="delivery-icon">📦</span><span><b>Parceiro terceirizado</b><small>Entrega por parceiro externo</small></span><strong>R$ 7,00</strong></label>
+            </div>
+            <label class="field-label" for="bairro">Bairro <span>(para identificação logística)</span></label>
+            <input class="text-field" id="bairro" type="text" placeholder="Digite seu bairro">
+            <p class="field-hint">No protótipo, as taxas são valores demonstrativos. A regra real por bairro deve ser configurada pela operação do Adamastor.</p>
+          </article>
+
+          <article class="panel privacy-panel">
+            <div class="panel-heading"><span class="number">04</span><div><h3>Privacidade e LGPD</h3><p>Precisamos do seu aceite para processar o pedido.</p></div></div>
+            <label class="consent"><input type="checkbox" id="aceiteLGPD"><span>Li e aceito o <button type="button" class="text-button" id="openPrivacy">aviso de privacidade</button> e autorizo o uso dos dados informados para atendimento e processamento deste pedido.</span></label>
+            <small class="privacy-note">O aceite é obrigatório para continuar. Este protótipo não envia nem armazena seus dados em um servidor.</small>
+          </article>
+        </div>
+
+        <aside class="summary-card">
+          <div class="summary-top"><span>RESUMO DO PEDIDO</span><span class="summary-bag">▣</span></div>
+          <h3>Seu açaí <em>especial</em></h3>
+          <div class="summary-product"><span>🍇</span><div><b>Açaí tradicional</b><small>Copo de 300 mL</small></div><strong>R$ 15,00</strong></div>
+          <div class="summary-line"><span>Adicionais <small id="summaryExtras">Nenhum selecionado</small></span><b id="valorAdicionais">R$ 0,00</b></div>
+          <div class="summary-line"><span>Recebimento <small id="summaryDelivery">Não selecionado</small></span><b id="valorEntrega">R$ 0,00</b></div>
+          <div class="summary-divider"></div>
+          <div class="total-line"><span>Total</span><strong id="total">R$ 15,00</strong></div>
+          <button class="finish-button" id="finalizar">Finalizar pedido <span>→</span></button>
+          <p class="secure-note">♢ Seus dados são tratados com cuidado</p>
+          <div id="resultado" class="result-box" role="status" aria-live="polite"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="architecture-section" id="arquitetura">
+      <div class="section-wrap">
+        <div class="section-heading architecture-heading">
+          <div><div class="eyebrow">POR TRÁS DA EXPERIÊNCIA</div><h2>Arquitetura do sistema</h2><p>Visão técnica do Açaí do Bairro conforme o Capítulo 04 — Arquitetura Modular & Fluxos Operacionais.</p></div>
+          <span class="architecture-stamp">UML • CAP. 04</span>
+        </div>
+        <div class="architecture-tabs" role="tablist" aria-label="Diagramas da arquitetura">
+          <button class="arch-tab active" data-tab="atividades" role="tab" aria-selected="true">01 · Atividades</button>
+          <button class="arch-tab" data-tab="componentes" role="tab" aria-selected="false">02 · Componentes</button>
+          <button class="arch-tab" data-tab="implantacao" role="tab" aria-selected="false">03 · Implantação</button>
+          <button class="arch-tab" data-tab="parecer" role="tab" aria-selected="false">04 · Parecer</button>
+        </div>
+
+        <section class="arch-content active" id="atividades" role="tabpanel">
+          <div class="diagram-title"><div><h3>Diagrama de Atividades UML</h3><p>Fluxo operacional dividido nas três raias exigidas.</p></div><span class="uml-label">COMPORTAMENTAL</span></div>
+          <div class="swimlane-diagram">
+            <div class="start-node">● <small>INÍCIO</small></div>
+            <div class="lanes">
+              <div class="lane"><div class="lane-title">CLIENTE</div><div class="lane-body">
+                <div class="activity">Seleciona açaí<br>de 300 mL</div><div class="flow-arrow">↓</div>
+                <div class="activity">Escolhe até 2<br>adicionais</div><div class="flow-arrow">↓</div>
+                <div class="activity">Escolhe retirada<br>ou entrega</div><div class="flow-arrow">↓</div>
+                <div class="activity">Aceita aviso<br>de privacidade</div>
+              </div></div>
+              <div class="lane"><div class="lane-title">SISTEMA ADAMASTOR</div><div class="lane-body">
+                <div class="activity">Recebe as<br>escolhas</div><div class="flow-arrow">↓</div>
+                <div class="decision">Até 2<br>adicionais?</div><div class="guard-row"><span>[não]</span><span>[sim]</span></div>
+                <div class="activity reject">Bloqueia seleção<br>excedente</div><div class="activity">Valida aceite<br>LGPD</div><div class="flow-arrow">↓</div>
+                <div class="decision">Aceite válido?</div><div class="guard-row"><span>[não]</span><span>[sim]</span></div>
+                <div class="activity reject">Solicita aceite</div><div class="activity">Calcula total e<br>aciona logística</div>
+              </div></div>
+              <div class="lane"><div class="lane-title">COZINHA / EXPEDIÇÃO</div><div class="lane-body">
+                <div class="activity">Recebe pedido<br>validado</div><div class="flow-arrow">↓</div>
+                <div class="activity">Prepara açaí e<br>adicionais</div><div class="flow-arrow">↓</div>
+                <div class="activity">Separa para balcão<br>ou despacho</div><div class="flow-arrow">↓</div>
+                <div class="activity">Libera pedido<br>para entrega/retirada</div>
+              </div></div>
+            </div>
+            <div class="end-node">◎ <small>FIM</small></div>
+          </div>
+          <p class="diagram-caption"><b>Decisões e guardas:</b> [até 2 adicionais] permite seguir; [mais de 2] bloqueia a seleção excedente. [aceite LGPD] permite processar o pedido; [sem aceite] interrompe a finalização. A modalidade deve ser Balcão, Motoboy Próprio ou Parceiro Terceirizado.</p>
+        </section>
+
+        <section class="arch-content" id="componentes" role="tabpanel" hidden>
+          <div class="diagram-title"><div><h3>Diagrama de Componentes UML</h3><p>Quatro módulos independentes conectados por interfaces e dependências.</p></div><span class="uml-label">ESTRUTURAL</span></div>
+          <div class="component-diagram">
+            <div class="component-box interface-component"><span class="component-stereotype">«component»</span><div class="component-symbol">▣</div><h4>Interface Web/App</h4><p>Exibe produtos, recebe escolhas e apresenta o resumo ao cliente.</p><span class="port">I_Cliente</span></div>
+            <div class="connector"><span>«use»</span><i>╌╌╌➜</i><small>requisição do pedido</small></div>
+            <div class="component-box engine-component"><span class="component-stereotype">«component»</span><div class="component-symbol">⚙</div><h4>Motor de Pedidos & Regras</h4><p>Valida até 2 adicionais, aceite LGPD e calcula o valor total.</p><span class="port">I_Pedidos</span></div>
+            <div class="component-branches">
+              <div class="branch"><span>«use»</span><i>╌╌╌➜</i></div><div class="branch"><span>«use»</span><i>╌╌╌➜</i></div>
+            </div>
+            <div class="component-bottom">
+              <div class="component-box logistics-component"><span class="component-stereotype">«component»</span><div class="component-symbol">⌖</div><h4>Logística & Frete</h4><p>Aplica regras de entrega por bairro e direciona a modalidade escolhida.</p><span class="port">I_Logística</span></div>
+              <div class="component-box external-component"><span class="component-stereotype">«component»</span><div class="component-symbol">⇄</div><h4>Serviços Externos</h4><p>Integra pagamento e API do entregador terceirizado.</p><span class="port">I_Serviços</span></div>
+            </div>
+          </div>
+          <div class="module-roles"><div><b>Interface Web/App</b><span>Camada de apresentação, sem concentrar regras de negócio.</span></div><div><b>Motor de Pedidos</b><span>Centraliza validações e cálculo do pedido.</span></div><div><b>Logística & Frete</b><span>Isola regras de entrega e roteamento por bairro.</span></div><div><b>Serviços Externos</b><span>Encapsula integrações com pagamento e parceiro.</span></div></div>
+        </section>
+
+        <section class="arch-content" id="implantacao" role="tabpanel" hidden>
+          <div class="diagram-title"><div><h3>Diagrama de Implantação UML</h3><p>Distribuição física simplificada dos artefatos em três nós.</p></div><span class="uml-label">VISÃO FÍSICA</span></div>
+          <div class="deployment-diagram">
+            <div class="node-card"><div class="node-top">«device»</div><div class="node-icon">▱</div><h4>Smartphone / Navegador do Cliente</h4><div class="artifact"><span>«artifact»</span><b>Interface Web/App</b><small>HTML • CSS • JavaScript</small></div></div>
+            <div class="network-link"><b>⟷</b><span>«HTTPS»</span><small>comunicação segura</small></div>
+            <div class="node-card server-node"><div class="node-top">«server»</div><div class="node-icon">▤</div><h4>Servidor em Nuvem do Adamastor</h4><div class="artifact"><span>«artifact»</span><b>Motor de Pedidos</b><small>Validações e cálculo</small></div><div class="artifact"><span>«artifact»</span><b>Logística & Frete</b><small>Regras por bairro</small></div></div>
+            <div class="network-link"><b>⟷</b><span>«HTTPS»</span><small>integração externa</small></div>
+            <div class="node-card external-node"><div class="node-top">«external»</div><div class="node-icon">☁</div><h4>Nuvem Parceira</h4><div class="artifact"><span>«artifact»</span><b>Gateway de Pagamento</b><small>Serviço externo</small></div><div class="artifact"><span>«artifact»</span><b>API Terceirizada</b><small>Serviço de entrega</small></div></div>
+          </div>
+          <p class="diagram-caption">O navegador hospeda a interface. O servidor em nuvem executa o motor de pedidos e a logística. A nuvem parceira disponibiliza o gateway de pagamento e a API terceirizada. As conexões entre os nós utilizam HTTPS.</p>
+        </section>
+
+        <section class="arch-content" id="parecer" role="tabpanel" hidden>
+          <div class="diagram-title"><div><h3>Parecer de Arquitetura Modular</h3><p>Manutenção, separação de responsabilidades e baixo acoplamento.</p></div><span class="uml-label">ANÁLISE TÉCNICA</span></div>
+          <div class="opinion-card">
+            <div class="opinion-mark">“</div>
+            <div><h4>Estudo de caso</h4><p>Se o Adamastor decidir trocar a empresa de Entrega Terceirizada por outro aplicativo parceiro no próximo mês, como a separação em Componentes evita ter que refazer as telas do cliente?</p></div>
+          </div>
+          <div class="opinion-answer"><span class="answer-label">PARECER</span><p>A separação em componentes evita refazer as telas porque a interface Web/App não se comunica diretamente com a empresa terceirizada. Ela envia o pedido ao Motor de Pedidos, que aciona o componente de Logística & Frete. Esse módulo concentra a comunicação com os serviços externos por meio de uma interface definida.</p><p>Quando a empresa de entrega for substituída, a alteração ficará concentrada no componente de Serviços Externos e, se necessário, no adaptador ou configuração da integração de logística. A interface do cliente e suas telas continuam utilizando a mesma comunicação interna, sem precisar conhecer os detalhes do novo parceiro.</p><p>Isso caracteriza <b>baixo acoplamento</b>: cada componente possui uma responsabilidade clara e depende de contratos de comunicação, não de detalhes internos de outro sistema. A modularização reduz o impacto da manutenção, facilita testes e permite substituir serviços externos com menor risco de afetar as demais partes.</p></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand"><span class="brand-mark">A<span>+</span></span><span><b>Açaí do Bairro</b><small>ADAMASTOR</small></span></div><p>Projeto acadêmico • Modelagem de Sistemas • Capítulo 04</p><a href="#inicio">Voltar ao topo ↑</a></footer>
+
+  <dialog id="privacyDialog" class="privacy-dialog">
+    <div class="dialog-head"><h3>Aviso de privacidade</h3><button type="button" id="closePrivacy" aria-label="Fechar">×</button></div>
+    <p>Este protótipo solicita o aceite para demonstrar a etapa de conformidade com a LGPD no fluxo de pedido. Em uma implantação real, o responsável pelo Açaí do Bairro deverá publicar um aviso completo, identificar o controlador, informar as finalidades e bases legais aplicáveis, indicar os dados coletados, os prazos de retenção, os compartilhamentos e os canais para exercício dos direitos do titular.</p>
+    <p>Nesta demonstração, o campo de bairro é utilizado apenas para representar a informação necessária à logística. Os dados não são enviados a um servidor nem armazenados pelo protótipo.</p>
+    <button type="button" class="dialog-ok" id="understoodPrivacy">Entendi</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
